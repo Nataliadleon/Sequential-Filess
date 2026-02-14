@@ -1,0 +1,22 @@
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Archivo Secuencial.exe
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Archivo Secuencial.deps.json
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Archivo Secuencial.runtimeconfig.json
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Archivo Secuencial.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Archivo Secuencial.pdb
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\Id3.Net.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\bin\Debug\net8.0-windows\JetBrains.Annotations.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.csproj.AssemblyReference.cache
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo_Secuencial.Form1.resources
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.csproj.GenerateResource.cache
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.AssemblyInfoInputs.cache
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.AssemblyInfo.cs
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.csproj.CoreCompileInputs.cache
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.sourcelink.json
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo .55150341.Up2Date
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\refint\Archivo Secuencial.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.pdb
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo Secuencial.genruntimeconfig.cache
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\ref\Archivo Secuencial.dll
+C:\Users\Nat\source\repos\Archivo-Secuencial\Archivo Secuencial\obj\Debug\net8.0-windows\Archivo_Secuencial.Properties.Resources.resources
